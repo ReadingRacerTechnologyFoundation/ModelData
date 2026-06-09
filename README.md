@@ -1,4 +1,4 @@
-# PocketSphinxForUnity
+# Speech Recognition Model Data
 
 ModelData is intended to be used with PocketSphinxForUnity. It contains any model information needed by [PocketSphinx](https://github.com/ReadingRacerTechnologyFoundation/PocketSphinxForUnity)
 
